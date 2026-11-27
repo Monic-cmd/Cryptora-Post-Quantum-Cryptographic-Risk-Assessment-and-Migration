@@ -1,0 +1,6 @@
+{
+  "name": "Q-PQC Scanner",
+  "description": "Post-Quantum Cryptography Readiness Scanner for TLS endpoints, repository cryptographic APIs, HNDL risk analysis, NIST PQC migration advisory, benchmarking, and CBOM reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
